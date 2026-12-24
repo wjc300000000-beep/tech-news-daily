@@ -1,0 +1,11 @@
+{
+ "day": "2026-12-24",
+ "raw": 103,
+ "deduped": 78,
+ "after_gate1": 40,
+ "published": 40,
+ "dup_url": 25,
+ "dup_simhash": 0,
+ "dup_semantic": 0,
+ "llm": true
+}
